@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect, type JSX } from "react";
 import { FaReact, FaExternalLinkAlt, FaGithub } from "react-icons/fa";
 import { FaMeta, FaPython } from "react-icons/fa6";
-
+import prompt from "../assets/prompt.jfif";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -20,7 +20,7 @@ import titanic from "../assets/titanic.jfif";
 import wonder from "../assets/wonder.jpg";
 import finance from "../assets/finance.avif";
 import boltz from "../assets/image.png";
-import { SiGooglegemini, SiJavascript, SiLangchain, SiMysql, SiTailwindcss, SiTypescript } from "react-icons/si";
+import { SiGooglegemini, SiJavascript, SiLangchain, SiMysql, SiNextdotjs, SiTailwindcss, SiTypescript } from "react-icons/si";
 import { MdAnimation, MdStorage } from "react-icons/md";
 import { RiAiGenerate } from "react-icons/ri";
 
@@ -40,6 +40,16 @@ interface Project {
 }
 
 const projects: Project[] = [
+  {
+    id: "super-prompt",
+    name: "Super Prompt",
+    image: prompt,
+    category: "personal",
+    short:
+      "A web application that generates prompts for AI models based on user input, built using React, Tailwind CSS, and OpenAI API.",
+    techStack: [{ name: "Next.js", icon: <SiNextdotjs /> }, { name: "Tailwind CSS", icon: <SiTailwindcss /> }, {name: "TypeScript", icon: <SiTypescript />}, {name:"OpenAI API", icon: <FaMeta />}],
+    githubLink: "https://github.com/JainamKarania/super-prompt/",
+  },
   {
     id: "woi",
     name: "Wonders of India",
