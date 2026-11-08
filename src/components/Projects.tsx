@@ -47,7 +47,7 @@ const projects: Project[] = [
     category: "personal",
     short:
       "A web application that generates prompts for AI models based on user input, built using React, Tailwind CSS, and OpenAI API.",
-    techStack: [{ name: "Next.js", icon: <SiNextdotjs /> }, { name: "Tailwind CSS", icon: <SiTailwindcss /> }, {name: "TypeScript", icon: <SiTypescript />}, {name:"OpenAI API", icon: <FaMeta />}],
+    techStack: [{ name: "Next.js", icon: <SiNextdotjs /> },{name: "PostgreSQL", icon: <SiMysql />}, { name: "Tailwind CSS", icon: <SiTailwindcss /> }, {name: "TypeScript", icon: <SiTypescript />}, {name:"OpenAI API", icon: <FaMeta />}],
     githubLink: "https://github.com/JainamKarania/super-prompt/",
   },
   {
